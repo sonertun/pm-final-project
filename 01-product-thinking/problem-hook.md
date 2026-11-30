@@ -8,7 +8,7 @@
 
 **Path:** RouteLogic Velocity (B2B)
 
-_One line on why you picked it._
+This is more inline with what we are doing at IKEA and core services and unforntuately our way of working, saying yes to too many thigns and the need arising to simlify 
 
 ## 2. The strategic crisis
 
