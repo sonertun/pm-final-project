@@ -8,8 +8,8 @@
 
 **Path:** RouteLogic Velocity (B2B)
 
-This is more inline with what we are doing at IKEA and core services and unforntuately our way of working, saying yes to too many thigns and the need arising to simplify 
-
+**This is more inline with what we are doing at IKEA and core services and unforntuately our way of working, saying yes to too many thigns and the need arising to simplify 
+**
 ## 2. The strategic crisis
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
