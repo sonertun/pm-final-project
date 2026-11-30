@@ -20,7 +20,7 @@ _The big-picture business risk. If the company does nothing for 12 months, what 
 
 _The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
 
-> The user is currently forced to…
+I dont want to touch it it may break something. with the amount of features and capabilities, soltuion can do many things but it became so complex.
 
 ## 4. Problem hook
 
