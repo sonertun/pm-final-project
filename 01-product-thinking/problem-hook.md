@@ -8,13 +8,14 @@
 
 **Path:** RouteLogic Velocity (B2B)
 
-**This is more inline with what we are doing at IKEA and core services and unforntuately our way of working, saying yes to too many thigns and the need arising to simplify 
-**
+This is more inline with what we are doing at IKEA and core services and unforntuately our way of working, saying yes to too many thigns and the need arising to simplify 
+
 ## 2. The strategic crisis
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
-If we continue adding features without simplifying the product, RouteLogic Velocity risks becoming harder to use and maintain. Competitors that offer a simpler, more focused experience could win our enterprise accounts.
+If we keep adding features without simplifying RouteLogic Velocity, the product will become harder to use and maintain. Users will spend more time navigating and configuring it instead of saving time—the very value we promise. Competitors with simpler, more focused solutions could win our enterprise accounts.
+
 
 ## 3. The moment of misery
 
