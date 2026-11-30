@@ -8,19 +8,20 @@
 
 **Path:** RouteLogic Velocity (B2B)
 
-This is more inline with what we are doing at IKEA and core services and unforntuately our way of working, saying yes to too many thigns and the need arising to simlify 
+This is more inline with what we are doing at IKEA and core services and unforntuately our way of working, saying yes to too many thigns and the need arising to simplify 
 
 ## 2. The strategic crisis
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
-> If we do nothing for 12 months, the company will…
+If we continue adding features without simplifying the product, RouteLogic Velocity risks becoming harder to use and maintain. Competitors that offer a simpler, more focused experience could win our enterprise accounts.
 
 ## 3. The moment of misery
 
 _The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
 
-I dont want to touch it it may break something. with the amount of features and capabilities, soltuion can do many things but it became so complex.
+“I’m afraid to make a change in case I break something. The product can do a lot, but it has become so complex that I don’t need—or understand—many of its features. Getting started means configuring multiple settings and working through long documents just to learn what the product does and how to use it.”
+
 
 ## 4. Problem hook
 
