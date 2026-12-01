@@ -28,7 +28,9 @@ _The specific point where the product fails the user, forcing a manual workaroun
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-Our platform is powerful but it become so complex and time consuming for everday tasks 
+Drivers need to finish everyday tasks quickly, but the platform’s complexity makes simple actions slow and hard to find.
+
+We help delivery teams complete everyday tasks faster with a simpler, more focused platform that makes essential actions easy to find, while preserving the powerful capabilities operations teams rely on.
 
 ## 5. Value proposition
 
