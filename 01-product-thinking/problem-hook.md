@@ -30,13 +30,12 @@ _One urgent sentence fusing the business risk and the user pain, your pitch for 
 
 Drivers need to finish everyday tasks quickly, but the platform’s complexity makes simple actions slow and hard to find.
 
-We help delivery teams complete everyday tasks faster with a simpler, more focused platform that makes essential actions easy to find, while preserving the powerful capabilities operations teams rely on.
 
 ## 5. Value proposition
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
+We help delivery teams complete everyday tasks faster with a simpler, more focused platform that makes essential actions easy to find, while preserving the powerful capabilities operations teams rely on.
 
 ## 6. Cold-read self-review
 
