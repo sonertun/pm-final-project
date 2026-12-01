@@ -28,7 +28,7 @@ _The specific point where the product fails the user, forcing a manual workaroun
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must solve [business risk] by addressing [user pain]…
+We need to simplify
 
 ## 5. Value proposition
 
