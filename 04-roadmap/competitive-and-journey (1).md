@@ -20,4 +20,5 @@ It can delay shared status: Dispatchers already report that driver status update
 
 It lacks a clear in-app completion signal: The app’s photo-upload issue also shows that drivers may not know whether an update has successfully registered.
 - **The evidence, a specific quote or behavior from the research that proves this:** Diego’s text is a practical response to a product that makes a frequent task too slow and awkward. But when users bypass the core workflow, the platform becomes less reliable as the shared source of operational truth—reinforcing workarounds and weakening adoption. That connects directly to the business risk in the Executive Summary: frontline experience is dragging down adoption, and a regional manager reported that renewal is at risk.
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** future_state_driver_journey.html
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):
+- - **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** [future_state_driver_journey.html](future_state_driver_journey.html)
