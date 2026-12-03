@@ -1,18 +1,31 @@
-# GTM Strategy & Success Dashboard
+# GTM Launch Plan, RouteLogic (B2B)
 
-> **Module 6 · ★ Deliverable 6.** Repo file `06-launch/gtm-and-dashboard.md` — part of your submission.
-> Do the lab in the **Module 6 · Exercise Guide** (linked from the Module 6 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It becomes the **GTM Strategy & Success Dashboard** slide of your Module 6 final deck.
+| Field | Value |
+|---|---|
+| Feature | _(not filled in)_ |
+| Goal | Engagement |
+| Launch tier | S, Minimal |
 
-## Go-to-market summary
+## Goal & Audience
+- **Goal:** Engagement, our new feature is aiming to reduce the time it takes for the drivers to complete their task with single click compliance.
+- **Target audience:** Time stressed drivers
 
-_A concise overview of your launch plan: channels, launch size, and overall strategy._
+## Launch Tier
+- **S, Minimal**, Completion rate increase within the app, to reduce the churn (lagging factor)
 
-_____
+## Channels
+1. **Owned: App, Website, email**
+2. **Earned: _(not filled in)_**
+3. **Paid: _(not filled in)_**
 
-## Success dashboard
+## Enablement & Assets
+_(not filled in)_
 
-| KPI | Baseline | Target | Measurement window |
-|---|---|---|---|
-| _____ | _____ | _____ | _____ |
-| _____ | _____ | _____ | _____ |
+## Ownership, Budget & Timeline
+- **Ownership & budget:** _(not filled in)_
+- **Timeline:** _(not filled in)_
+
+## Success Metrics
+- **Metrics:** enagagement of the new app is 50% of daily active users within 2 weeks
+- **Bad signal to watch for:** engagament is below 5%
+- **Likely post-launch decision:** _(not filled in)_
