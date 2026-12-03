@@ -20,4 +20,4 @@ _____
 
 _A visual or interactive model of your proposed solution._
 
-_[screenshot or link to your prototype]_
+[Open the RouteLogic clickable wireframe](routelogic_clickable_wireframe%20%282%29.html)
